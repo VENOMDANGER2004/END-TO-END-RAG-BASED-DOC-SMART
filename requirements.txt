@@ -1,0 +1,56 @@
+# Document Smart – RAG-Based Document Q&A with OCR
+# Install with: pip install -r requirements.txt
+#
+# System packages for OCR and PDF-to-image conversion
+# (Ubuntu / Google Colab): apt-get install tesseract-ocr poppler-utils
+
+# --- Core application (Enhanced_Document_Q&A_System_with_Intelligent_RAG_Pipeline) ---
+numpy
+pandas
+pymupdf
+PyPDF2
+pypdf
+pdfplumber
+pytesseract
+Pillow
+faiss-cpu
+sentence-transformers
+google-generativeai
+gradio
+gradio_pdf
+llama-index
+llama-index-embeddings-huggingface
+llama-index-llms-gemini
+
+# --- Chunking, retrieval and evaluation notebooks ---
+llama-index-readers-file
+llama-index-retrievers-bm25
+llama-index-postprocessor-sbert-rerank
+llama-index-vector-stores-chroma
+chromadb
+llama-index-llms-google-genai
+llama-index-embeddings-google-genai
+llama-index-llms-huggingface
+langchain-text-splitters
+google-genai
+nest_asyncio
+
+# --- Local LLMs, e.g. 4-bit Mistral 7B (GPU runtime) ---
+torch
+transformers
+accelerate
+bitsandbytes
+
+# --- OCR and image-processing notebooks ---
+opencv-python
+pdf2image
+easyocr
+matplotlib
+
+# --- Optional: install separately, these need special builds ---
+# Mistral 7B GGUF with llama.cpp (CUDA 12.3 wheel):
+#   pip install llama-cpp-python==0.2.90 --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu123
+#   pip install llama-index-llms-llama-cpp
+# PaddleOCR (needs numpy<2.0):
+#   pip install "paddlepaddle==2.6.1" -f https://www.paddlepaddle.org.cn/whl/linux/mkl/avx/stable.html
+#   pip install "paddleocr==2.7.3" "numpy<2.0"
